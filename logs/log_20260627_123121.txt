@@ -1,0 +1,110 @@
+[12:31:35] Abrí el menú correspondiente en el juego. Arranca en 3 segundos...
+[12:31:38] === Ciclo 1 ===
+[12:31:47] Comprado: 15x pan_de_hamburguesa
+[12:31:52] Comprado: 15x Bacon
+[12:31:58] Comprado: 15x salsa_mostaza
+[12:32:04] Comprado: 30x queso
+[12:32:09] Comprado: 15x lechuga
+[12:32:15] Comprado: 45x carne
+[12:32:26] Cocinando: 15x mega_bigbang
+[12:32:27] Esperando ~153s a que termine de cocinar todo...
+[12:35:10] Depositar: 15x mega_bigbang
+[12:35:27] Secuencia completa.
+[12:35:27] Pausa entre ciclos...
+[12:35:32] === Ciclo 2 ===
+[12:35:41] Comprado: 15x pan_de_hamburguesa
+[12:35:46] Comprado: 15x Bacon
+[12:35:52] Comprado: 15x salsa_mostaza
+[12:35:58] Comprado: 30x queso
+[12:36:03] Comprado: 15x lechuga
+[12:36:09] Comprado: 45x carne
+[12:36:20] Cocinando: 15x mega_bigbang
+[12:36:21] Esperando ~153s a que termine de cocinar todo...
+[12:39:04] Depositar: 15x mega_bigbang
+[12:39:21] Secuencia completa.
+[12:39:21] Pausa entre ciclos...
+[12:39:26] === Ciclo 3 ===
+[12:39:35] Comprado: 15x pan_de_hamburguesa
+[12:39:40] Comprado: 15x Bacon
+[12:39:46] Comprado: 15x salsa_mostaza
+[12:39:52] Comprado: 30x queso
+[12:39:57] Comprado: 15x lechuga
+[12:40:03] Comprado: 45x carne
+[12:40:14] Cocinando: 15x mega_bigbang
+[12:40:15] Esperando ~153s a que termine de cocinar todo...
+[12:42:58] Depositar: 15x mega_bigbang
+[12:43:15] Secuencia completa.
+[12:43:15] Pausa entre ciclos...
+[12:43:20] === Ciclo 4 ===
+[12:43:29] Comprado: 15x pan_de_hamburguesa
+[12:43:34] Comprado: 15x Bacon
+[12:43:40] Comprado: 15x salsa_mostaza
+[12:43:46] Comprado: 30x queso
+[12:43:51] Comprado: 15x lechuga
+[12:43:57] Comprado: 45x carne
+[12:44:08] Cocinando: 15x mega_bigbang
+[12:44:09] Esperando ~153s a que termine de cocinar todo...
+[12:46:52] Depositar: 15x mega_bigbang
+[12:47:09] Secuencia completa.
+[12:47:09] Pausa entre ciclos...
+[12:47:14] === Ciclo 5 ===
+[12:47:23] Comprado: 15x pan_de_hamburguesa
+[12:47:28] Comprado: 15x Bacon
+[12:47:34] Comprado: 15x salsa_mostaza
+[12:47:40] Comprado: 30x queso
+[12:47:45] Comprado: 15x lechuga
+[12:47:51] Comprado: 45x carne
+[12:48:02] Cocinando: 15x mega_bigbang
+[12:48:03] Esperando ~153s a que termine de cocinar todo...
+[12:50:46] Depositar: 15x mega_bigbang
+[12:51:03] Secuencia completa.
+[12:51:03] Pausa entre ciclos...
+[12:51:08] === Ciclo 6 ===
+[12:51:17] Comprado: 15x pan_de_hamburguesa
+[12:51:22] Comprado: 15x Bacon
+[12:51:28] Comprado: 15x salsa_mostaza
+[12:51:34] Comprado: 30x queso
+[12:51:40] Comprado: 15x lechuga
+[12:51:45] Comprado: 45x carne
+[12:51:57] Cocinando: 15x mega_bigbang
+[12:51:57] Esperando ~153s a que termine de cocinar todo...
+[12:54:41] Depositar: 15x mega_bigbang
+[12:54:57] Secuencia completa.
+[12:54:57] Pausa entre ciclos...
+[12:55:02] === Ciclo 7 ===
+[12:55:11] Comprado: 15x pan_de_hamburguesa
+[12:55:16] Comprado: 15x Bacon
+[12:55:22] Comprado: 15x salsa_mostaza
+[12:55:28] Comprado: 30x queso
+[12:55:34] Comprado: 15x lechuga
+[12:55:39] Comprado: 45x carne
+[12:55:51] Cocinando: 15x mega_bigbang
+[12:55:51] Esperando ~153s a que termine de cocinar todo...
+[12:58:35] Depositar: 15x mega_bigbang
+[12:58:51] Secuencia completa.
+[12:58:51] Pausa entre ciclos...
+[12:58:56] === Ciclo 8 ===
+[12:59:05] Comprado: 15x pan_de_hamburguesa
+[12:59:10] Comprado: 15x Bacon
+[12:59:16] Comprado: 15x salsa_mostaza
+[12:59:22] Comprado: 30x queso
+[12:59:28] Comprado: 15x lechuga
+[12:59:33] Comprado: 45x carne
+[12:59:44] Cocinando: 15x mega_bigbang
+[12:59:45] Esperando ~153s a que termine de cocinar todo...
+[13:02:29] Depositar: 15x mega_bigbang
+[13:02:45] Secuencia completa.
+[13:02:45] Pausa entre ciclos...
+[13:02:50] === Ciclo 9 ===
+[13:02:59] Comprado: 15x pan_de_hamburguesa
+[13:03:04] Comprado: 15x Bacon
+[13:03:10] Comprado: 15x salsa_mostaza
+[13:03:16] Comprado: 30x queso
+[13:03:22] Comprado: 15x lechuga
+[13:03:27] Comprado: 45x carne
+[13:03:38] Cocinando: 15x mega_bigbang
+[13:03:39] Esperando ~153s a que termine de cocinar todo...
+[13:06:23] Depositar: 15x mega_bigbang
+[13:06:39] Secuencia completa.
+[13:06:39] Pausa entre ciclos...
+[13:06:44] === Ciclo 10 ===

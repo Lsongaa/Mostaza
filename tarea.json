@@ -1,13 +1,13 @@
 {
   "tipo": "secuencia",
   "combo": "mega_bigbang",
-  "cantidad": 1,
+  "cantidad": 15,
   "camino_a_comprar": "compras",
   "camino_a_cocina": "cocina",
   "camino_a_stock": "stock",
   "camino_vuelta": "stock_a_compras",
   "depositar_en_stock": true,
-  "tiempo_coccion": 8,
+  "tiempo_coccion": 10,
   "repetir": {
     "duracion_min": 120,
     "pausa_entre_ciclos": 5

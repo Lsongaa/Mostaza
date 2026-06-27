@@ -1,0 +1,22 @@
+[01:01:38] Abrí el menú correspondiente en el juego. Arranca en 3 segundos...
+[01:01:41] === Ciclo 1 ===
+[01:01:50] Comprado: 15x pan_de_hamburguesa
+[01:01:55] Comprado: 15x Bacon
+[01:02:01] Comprado: 15x salsa_mostaza
+[01:02:07] Comprado: 30x queso
+[01:02:13] Comprado: 15x lechuga
+[01:02:18] Comprado: 45x carne
+[01:02:30] Cocinando: 15x mega_bigbang
+[01:02:31] Esperando ~168s a que termine de cocinar todo...
+[01:05:29] Depositar: 15x mega_bigbang
+[01:05:45] Secuencia completa.
+[01:05:45] Pausa entre ciclos...
+[01:05:50] === Ciclo 2 ===
+[01:05:59] Comprado: 15x pan_de_hamburguesa
+[01:06:04] Comprado: 15x Bacon
+[01:06:10] Comprado: 15x salsa_mostaza
+[01:06:16] Comprado: 30x queso
+[01:06:22] Comprado: 15x lechuga
+[01:06:27] Comprado: 45x carne
+[01:06:39] Cocinando: 15x mega_bigbang
+[01:06:40] Esperando ~168s a que termine de cocinar todo...

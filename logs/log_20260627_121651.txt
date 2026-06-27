@@ -1,0 +1,95 @@
+[12:16:56] Abrí el menú correspondiente en el juego. Arranca en 3 segundos...
+[12:16:59] === Ciclo 1 ===
+[12:17:07] Comprado: 2x pan_de_hamburguesa
+[12:17:13] Comprado: 2x Bacon
+[12:17:19] Comprado: 2x salsa_mostaza
+[12:17:25] Comprado: 4x queso
+[12:17:30] Comprado: 2x lechuga
+[12:17:35] Comprado: 6x carne
+[12:17:47] Cocinando: 2x mega_bigbang
+[12:17:48] Esperando ~23s a que termine de cocinar todo...
+[12:18:21] Depositar: 2x mega_bigbang
+[12:18:38] Secuencia completa.
+[12:18:38] Pausa entre ciclos...
+[12:18:43] === Ciclo 2 ===
+[12:18:51] Comprado: 2x pan_de_hamburguesa
+[12:18:56] Comprado: 2x Bacon
+[12:19:03] Comprado: 2x salsa_mostaza
+[12:19:09] Comprado: 4x queso
+[12:19:14] Comprado: 2x lechuga
+[12:19:19] Comprado: 6x carne
+[12:19:31] Cocinando: 2x mega_bigbang
+[12:19:32] Esperando ~23s a que termine de cocinar todo...
+[12:20:05] Depositar: 2x mega_bigbang
+[12:20:21] Secuencia completa.
+[12:20:21] Pausa entre ciclos...
+[12:20:26] === Ciclo 3 ===
+[12:20:35] Comprado: 2x pan_de_hamburguesa
+[12:20:40] Comprado: 2x Bacon
+[12:20:46] Comprado: 2x salsa_mostaza
+[12:20:52] Comprado: 4x queso
+[12:20:58] Comprado: 2x lechuga
+[12:21:03] Comprado: 6x carne
+[12:21:15] Cocinando: 2x mega_bigbang
+[12:21:15] Esperando ~23s a que termine de cocinar todo...
+[12:21:49] Depositar: 2x mega_bigbang
+[12:22:05] Secuencia completa.
+[12:22:05] Pausa entre ciclos...
+[12:22:10] === Ciclo 4 ===
+[12:22:19] Comprado: 2x pan_de_hamburguesa
+[12:22:24] Comprado: 2x Bacon
+[12:22:30] Comprado: 2x salsa_mostaza
+[12:22:36] Comprado: 4x queso
+[12:22:41] Comprado: 2x lechuga
+[12:22:47] Comprado: 6x carne
+[12:22:58] Cocinando: 2x mega_bigbang
+[12:22:59] Esperando ~23s a que termine de cocinar todo...
+[12:23:32] Depositar: 2x mega_bigbang
+[12:23:49] Secuencia completa.
+[12:23:49] Pausa entre ciclos...
+[12:23:54] === Ciclo 5 ===
+[12:24:03] Comprado: 2x pan_de_hamburguesa
+[12:24:08] Comprado: 2x Bacon
+[12:24:14] Comprado: 2x salsa_mostaza
+[12:24:20] Comprado: 4x queso
+[12:24:25] Comprado: 2x lechuga
+[12:24:31] Comprado: 6x carne
+[12:24:42] Cocinando: 2x mega_bigbang
+[12:24:43] Esperando ~23s a que termine de cocinar todo...
+[12:25:16] Depositar: 2x mega_bigbang
+[12:25:33] Secuencia completa.
+[12:25:33] Pausa entre ciclos...
+[12:25:38] === Ciclo 6 ===
+[12:25:47] Comprado: 2x pan_de_hamburguesa
+[12:25:52] Comprado: 2x Bacon
+[12:25:58] Comprado: 2x salsa_mostaza
+[12:26:04] Comprado: 4x queso
+[12:26:09] Comprado: 2x lechuga
+[12:26:15] Comprado: 6x carne
+[12:26:26] Cocinando: 2x mega_bigbang
+[12:26:27] Esperando ~23s a que termine de cocinar todo...
+[12:27:00] Depositar: 2x mega_bigbang
+[12:27:17] Secuencia completa.
+[12:27:17] Pausa entre ciclos...
+[12:27:22] === Ciclo 7 ===
+[12:27:30] Comprado: 2x pan_de_hamburguesa
+[12:27:36] Comprado: 2x Bacon
+[12:27:42] Comprado: 2x salsa_mostaza
+[12:27:48] Comprado: 4x queso
+[12:27:53] Comprado: 2x lechuga
+[12:27:58] Comprado: 6x carne
+[12:28:10] Cocinando: 2x mega_bigbang
+[12:28:11] Esperando ~23s a que termine de cocinar todo...
+[12:28:44] Depositar: 2x mega_bigbang
+[12:29:01] Secuencia completa.
+[12:29:01] Pausa entre ciclos...
+[12:29:06] === Ciclo 8 ===
+[12:29:14] Comprado: 2x pan_de_hamburguesa
+[12:29:20] Comprado: 2x Bacon
+[12:29:26] Comprado: 2x salsa_mostaza
+[12:29:32] Comprado: 4x queso
+[12:29:37] Comprado: 2x lechuga
+[12:29:42] Comprado: 6x carne
+[12:29:54] Cocinando: 2x mega_bigbang
+[12:29:55] Esperando ~23s a que termine de cocinar todo...
+[12:30:28] Depositar: 2x mega_bigbang

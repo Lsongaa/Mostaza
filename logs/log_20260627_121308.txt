@@ -1,0 +1,8 @@
+[12:13:14] Abrí el menú correspondiente en el juego. Arranca en 3 segundos...
+[12:13:17] === Ciclo 1 ===
+[12:13:26] Comprado: 2x pan_de_hamburguesa
+[12:13:31] Comprado: 2x Bacon
+[12:13:37] Comprado: 2x salsa_mostaza
+[12:13:43] Comprado: 4x queso
+[12:13:48] Comprado: 2x lechuga
+[12:13:54] Comprado: 6x carne
