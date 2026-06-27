@@ -1,0 +1,59 @@
+{
+  "cajita_mostaza": {
+    "pan_de_hamburguesa": 1,
+    "sal": 1,
+    "papas_crudas": 1,
+    "queso": 1,
+    "carne": 1
+  },
+  "mega_bigbang": {
+    "pan_de_hamburguesa": 1,
+    "Bacon": 1,
+    "salsa_mostaza": 1,
+    "queso": 2,
+    "lechuga": 1,
+    "carne": 3
+  },
+  "mega_boom": {
+    "pan_de_hamburguesa": 1,
+    "cheddar": 2,
+    "salsa_bbq": 1,
+    "Bacon": 1,
+    "cebolla": 1,
+    "carne": 2
+  },
+  "mega_cuarto_xl": {
+    "pan_de_hamburguesa": 1,
+    "pepinillos": 1,
+    "salsa_mostaza": 1,
+    "cebolla": 1,
+    "queso": 2,
+    "carne": 2
+  },
+  "mega_taste": {
+    "carne": 2,
+    "salsa_tasty": 1,
+    "cheddar": 1,
+    "lechuga": 1,
+    "tomate": 1,
+    "Bacon": 1,
+    "pan_de_hamburguesa": 1
+  },
+  "papas_cheddar": {
+    "Bacon": 1,
+    "sal": 1,
+    "papas_crudas": 2,
+    "cheddar": 1
+  },
+  "papas_mostaza": {
+    "papas_crudas": 2,
+    "sal": 1
+  },
+  "pollo_crispy": {
+    "pollo_crispy_crudo": 1,
+    "lechuga": 1,
+    "mayonesa": 1,
+    "tomate": 1,
+    "pan_de_hamburguesa": 1
+  }
+}

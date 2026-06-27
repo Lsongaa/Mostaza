@@ -1,0 +1,262 @@
+{
+  "ingredientes": {
+    "Bacon": {
+      "pos": [
+        1263,
+        260
+      ],
+      "scroll": 0
+    },
+    "carne": {
+      "pos": [
+        1246,
+        329
+      ],
+      "scroll": 0
+    },
+    "cebolla": {
+      "pos": [
+        1249,
+        398
+      ],
+      "scroll": 0
+    },
+    "cheddar": {
+      "pos": [
+        1259,
+        462
+      ],
+      "scroll": 0
+    },
+    "lechuga": {
+      "pos": [
+        1250,
+        529
+      ],
+      "scroll": 0
+    },
+    "mayonesa": {
+      "pos": [
+        1246,
+        599
+      ],
+      "scroll": 0
+    },
+    "pan_de_hamburguesa": {
+      "pos": [
+        1254,
+        663
+      ],
+      "scroll": 0
+    },
+    "papas_crudas": {
+      "pos": [
+        1259,
+        734
+      ],
+      "scroll": 0
+    },
+    "pepinillos": {
+      "pos": [
+        1259,
+        292
+      ],
+      "scroll": 6
+    },
+    "pollo_crispy_crudo": {
+      "pos": [
+        1253,
+        354
+      ],
+      "scroll": 6
+    },
+    "queso": {
+      "pos": [
+        1264,
+        423
+      ],
+      "scroll": 6
+    },
+    "sal": {
+      "pos": [
+        1247,
+        485
+      ],
+      "scroll": 6
+    },
+    "salsa_bbq": {
+      "pos": [
+        1250,
+        558
+      ],
+      "scroll": 6
+    },
+    "salsa_mostaza": {
+      "pos": [
+        1245,
+        628
+      ],
+      "scroll": 6
+    },
+    "salsa_tasty": {
+      "pos": [
+        1244,
+        700
+      ],
+      "scroll": 6
+    },
+    "tomate": {
+      "pos": [
+        1252,
+        758
+      ],
+      "scroll": 6
+    }
+  },
+  "combos": {
+    "cajita_mostaza": {
+      "pos": [
+        1247,
+        292
+      ],
+      "scroll": 0
+    },
+    "mega_bigbang": {
+      "pos": [
+        1253,
+        408
+      ],
+      "scroll": 0
+    },
+    "mega_boom": {
+      "pos": [
+        1259,
+        536
+      ],
+      "scroll": 0
+    },
+    "mega_cuarto_xl": {
+      "pos": [
+        1247,
+        657
+      ],
+      "scroll": 0
+    },
+    "mega_taste": {
+      "pos": [
+        1256,
+        364
+      ],
+      "scroll": 5
+    },
+    "papas_cheddar": {
+      "pos": [
+        1248,
+        495
+      ],
+      "scroll": 5
+    },
+    "papas_mostaza": {
+      "pos": [
+        1248,
+        618
+      ],
+      "scroll": 5
+    },
+    "pollo_crispy": {
+      "pos": [
+        1246,
+        728
+      ],
+      "scroll": 5
+    }
+  },
+  "stock_items": {
+    "cajita_mostaza": {
+      "pos": [
+        1250,
+        262
+      ],
+      "scroll": 0
+    },
+    "mega_bigbang": {
+      "pos": [
+        1245,
+        330
+      ],
+      "scroll": 0
+    },
+    "mega_boom": {
+      "pos": [
+        1250,
+        396
+      ],
+      "scroll": 0
+    },
+    "mega_cuarto_xl": {
+      "pos": [
+        1239,
+        463
+      ],
+      "scroll": 0
+    },
+    "mega_taste": {
+      "pos": [
+        1238,
+        528
+      ],
+      "scroll": 0
+    },
+    "papas_cheddar": {
+      "pos": [
+        1253,
+        598
+      ],
+      "scroll": 0
+    },
+    "papas_mostaza": {
+      "pos": [
+        1248,
+        670
+      ],
+      "scroll": 0
+    },
+    "pollo_crispy": {
+      "pos": [
+        1247,
+        730
+      ],
+      "scroll": 0
+    }
+  },
+  "stock_menu": {
+    "depositar": [
+      1257,
+      257
+    ],
+    "retirar": [
+      1244,
+      327
+    ]
+  },
+  "input_cantidad": [
+    940,
+    559
+  ],
+  "confirmar": [
+    1038,
+    605
+  ],
+  "cancelar": [
+    913,
+    605
+  ],
+  "cerrar_menu": [
+    1408,
+    201
+  ],
+  "lista_punto": [
+    1253,
+    421
+  ]
+}
